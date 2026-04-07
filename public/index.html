@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Background Remover</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-900 text-white flex items-center justify-center min-h-screen">
+    <div class="bg-slate-800 p-10 rounded-2xl shadow-2xl w-full max-w-lg text-center border border-slate-700">
+        <h1 class="text-3xl font-extrabold mb-2 bg-gradient-to-r from-blue-400 to-emerald-400 bg-clip-text text-transparent">ClearBG</h1>
+        <p class="text-slate-400 mb-8">Professional AI Background Removal</p>
+        
+        <input type="file" id="imageInput" accept="image/*" class="block w-full text-sm text-slate-400 file:mr-4 file:py-2 file:px-4 file:rounded-full file:border-0 file:text-sm file:font-semibold file:bg-blue-600 file:text-white hover:file:bg-blue-500 cursor-pointer mb-6">
+        
+        <button onclick="handleUpload()" id="btn" class="w-full bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 rounded-xl transition-all disabled:opacity-50">Remove Background</button>
+        
+        <div id="loader" class="hidden mt-4 animate-pulse text-blue-400">Processing image...</div>
+        <div id="resultArea" class="mt-8 hidden">
+            <img id="outputImage" class="rounded-lg border-2 border-dashed border-slate-600 mb-4 mx-auto max-h-64">
+            <a id="downloadBtn" href="#" download="removed-bg.png" class="text-emerald-400 font-medium hover:underline">Download Transparent PNG</a>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
